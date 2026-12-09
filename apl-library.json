@@ -1,20 +1,20 @@
 {
-  "name": "trustme",
-  "package": "trustme",
-  "version": "1.0.0",
-  "title": "مكتبة trustme — مكتبة trustme للغة APL للغة APL",
-  "description": "مكتبة trustme للغة APL. كلمات عربية للغة APL تلف حزمة trustme.",
-  "entry": "trustme_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trustme"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trustme"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trustme"
+ "name": "trustme",
+ "package": "trustme",
+ "version": "1.0.0",
+ "title": "مكتبة trustme للغة APL",
+ "description": "مكتبة trustme للغة APL. كلمات عربية للغة APL تلف حزمة trustme.",
+ "entry": "trustme_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trustme"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trustme"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trustme"
 }
