@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة trustme للغة APL
 
 مكتبة trustme للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `trustme`.
